@@ -1,1 +1,4 @@
 # ninja log v6
+18	169	7808647716359622	CMakeFiles/matlabc.dir/matlabc/Src/Matrix.c.obj	443d8cbc13b0bbd5
+5	171	7808647716229156	CMakeFiles/matlabc.dir/main.c.obj	f148137fa97507d1
+171	589	7808647717889690	matlabc.exe	49ac8bf8dff28e4f

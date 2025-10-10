@@ -39,7 +39,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "matlabc::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-matlabc-Debug-cdb2ef3b958640da7e0a.json",
+					"jsonFile" : "target-matlabc-Debug-ced115e2e9d1ae73ada9.json",
 					"name" : "matlabc",
 					"projectIndex" : 0
 				}
@@ -55,6 +55,6 @@
 	"version" : 
 	{
 		"major" : 2,
-		"minor" : 8
+		"minor" : 6
 	}
 }

@@ -1,5 +1,5 @@
-ToolSet: 11.0 w64 (local)@F:\IDE\CLION\CLion 2024.3.6\bin\mingw
-Ninja: 1.12.1@F:\IDE\CLION\CLion 2024.3.6\bin\ninja\win\x64\ninja.exe
+ToolSet: 11.0 w64 (local)@F:\IDE\Jetbrains\CLion\bin\mingw
+Ninja: 1.12.0@F:\IDE\Jetbrains\CLion\bin\ninja\win\x64\ninja.exe
 Options: 
 
-Options:-DCMAKE_MAKE_PROGRAM=F:/IDE/CLION/CLion 2024.3.6/bin/ninja/win/x64/ninja.exe
+Options:-DCMAKE_MAKE_PROGRAM=F:/IDE/Jetbrains/CLion/bin/ninja/win/x64/ninja.exe
