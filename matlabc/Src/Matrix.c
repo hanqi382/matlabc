@@ -6,7 +6,7 @@
 #include "stdio.h"
 #include <stdlib.h>
 
-
+//cs
 
 void mat_init(mat *m, int x, int y) {
     if (m == NULL || x <= 0 || y <= 0) {
