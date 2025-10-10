@@ -1,4 +1,4 @@
-set(CMAKE_RC_COMPILER "F:/IDE/CLION/CLion 2024.3.6/bin/mingw/bin/windres.exe")
+set(CMAKE_RC_COMPILER "F:/IDE/Jetbrains/CLion/bin/mingw/bin/windres.exe")
 set(CMAKE_RC_COMPILER_ARG1 "")
 set(CMAKE_RC_COMPILER_LOADED 1)
 set(CMAKE_RC_SOURCE_FILE_EXTENSIONS rc;RC)

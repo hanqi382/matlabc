@@ -1,4 +1,10 @@
-"F:\IDE\CLION\CLion 2024.3.6\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=F:/IDE/CLION/CLion 2024.3.6/bin/ninja/win/x64/ninja.exe" -G Ninja -S "F:\project\computer\c\matlabc malloc" -B "F:\project\computer\c\matlabc malloc\cmake-build-mingw"
--- Configuring done (0.3s)
+F:\IDE\Jetbrains\CLion\bin\cmake\win\x64\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=F:/IDE/Jetbrains/CLion/bin/ninja/win/x64/ninja.exe -G Ninja -S "F:\project\computer\c\matlabc malloc" -B "F:\project\computer\c\matlabc malloc\cmake-build-mingw"
+-- The C compiler identification is GNU 13.1.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: F:/IDE/Jetbrains/CLion/bin/mingw/bin/gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (1.1s)
 -- Generating done (0.0s)
 -- Build files have been written to: F:/project/computer/c/matlabc malloc/cmake-build-mingw
