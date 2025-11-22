@@ -1,0 +1,3 @@
+F:\IDE\Jetbrains\CLion\bin\cmake\win\x64\bin\cmake.exe -E rm -f CMakeFiles\matlabc.dir/objects.a
+F:\IDE\Jetbrains\CLion\bin\mingw\bin\ar.exe qc CMakeFiles\matlabc.dir/objects.a @CMakeFiles\matlabc.dir\objects1.rsp
+F:\IDE\Jetbrains\CLion\bin\mingw\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\matlabc.dir/objects.a -Wl,--no-whole-archive -o matlabc.exe -Wl,--out-implib,libmatlabc.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\matlabc.dir\linkLibs.rsp
