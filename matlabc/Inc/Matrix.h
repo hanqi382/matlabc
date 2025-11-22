@@ -51,7 +51,9 @@ mat list_mal(list listx,int x,int y);
 determinant mat_determinant(mat matx);
 // 定义一个函数，名为array_list，参数为一个float类型的数组listx
 list array_list(float listx[]);
-
+mat mat_input(float **num, int x, int y);//二维载入
+mat mat_inverse(mat matx);
+float mat_sumsqr(mat mat_in);
 #ifdef __cplusplus
 }
 #endif

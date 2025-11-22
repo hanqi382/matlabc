@@ -1,7 +1,24 @@
 #include <stdio.h>
 #include "Matrix.h"
 list l;
+float matrix[3][3] = {
+        {1.0,3.4,4.8},    // 第一行其他元素为0
+        {4.0, 5.0,4.8}, // 第一行其他元素为0
+        {7.0, 8.0, 9.0}
+};
 
+float matrixo[3][3] = {
+        {1.0,3.4,4.8},    // 第一行其他元素为0
+        {2.0, 5.0,4.8}, // 第一行其他元素为0
+        {7.0, 8.0, 9.0}
+};
+
+float mb[3][3] = {
+        {1.0,3.4,4.8},    // 第一行其他元素为0
+        {2.0, 5.0,4.8}, // 第一行其他元素为0
+        {7.0, 8.0, 9.0}
+};
+float *mb_ptr[3]={mb[0],mb[1],mb[2]};
 mat dingyi(){
     float i=0;
     int x1,y1=0;
@@ -67,5 +84,15 @@ int main(void) {
     printf("determinant_mat\n");
     mat_print(hls.mat);
 
+
+    mat h;
+    mat_init(&h,3,3);
+    float *matrix_ptrs[3] = {matrix[0], matrix[1], matrix[2]};
+    h=mat_input(matrix_ptrs,3,3);
     printf("determinant%f\n",hls.determinant);
+    mat mbm;
+    mbm=mat_input(mb_ptr,3,3);
+    mbm=mat_inverse(mbm);
+    printf("mat_inverse\n");
+    mat_print(mbm);
 }

@@ -205,3 +205,100 @@ mat mat_mul(mat mat_a,mat mat_b){
     }
     return mat_out;
 }
+
+mat mat_input(float **num, int x, int y) {
+    mat out_mat;
+
+    // 添加参数检查
+    if (!num || x <= 0 || y <= 0) {
+        // 处理错误情况
+        return out_mat;
+    }
+
+    mat_init(&out_mat, x, y);
+
+    for(int yi = 0; yi < y; yi++) {
+        for(int xi = 0; xi < x; xi++) {
+            // 添加边界检查
+            if (num[yi] && xi < x) {
+                out_mat.mat[yi][xi] = num[yi][xi];
+            }
+        }
+    }
+
+    return out_mat;
+}
+
+
+mat mat_inverse(mat matx) {
+    // 首先检查矩阵是否为方阵
+    if (matx.x != matx.y) {
+        printf("Error: Matrix must be square for inversion\n");
+        return matx;
+    }
+
+    // 计算行列式
+    determinant det = mat_determinant(matx);
+    if (det.determinant == 0) {
+        printf("Error: Matrix is singular (determinant = 0)\n");
+        return matx;
+    }
+
+    // 创建增广矩阵 [A|I]
+    mat augmented;
+    mat_init(&augmented, matx.x * 2, matx.y);
+
+    // 复制原矩阵到左边
+    for (int i = 0; i < matx.y; i++) {
+        for (int j = 0; j < matx.x; j++) {
+            augmented.mat[i][j] = matx.mat[i][j];
+        }
+        // 添加单位矩阵到右边
+        for (int j = 0; j < matx.x; j++) {
+            augmented.mat[i][j + matx.x] = (i == j) ? 1.0f : 0.0f;
+        }
+    }
+
+    // 高斯-约旦消元
+    for (int i = 0; i < matx.y; i++) {
+        // 将主元归一化
+        float pivot = augmented.mat[i][i];
+        for (int j = 0; j < matx.x * 2; j++) {
+            augmented.mat[i][j] /= pivot;
+        }
+
+        // 消去其他行的当前列
+        for (int k = 0; k < matx.y; k++) {
+            if (k != i) {
+                float factor = augmented.mat[k][i];
+                for (int j = 0; j < matx.x * 2; j++) {
+                    augmented.mat[k][j] -= factor * augmented.mat[i][j];
+                }
+            }
+        }
+    }
+
+    // 提取逆矩阵（增广矩阵的右半部分）
+    mat inverse;
+    mat_init(&inverse, matx.x, matx.y);
+    for (int i = 0; i < matx.y; i++) {
+        for (int j = 0; j < matx.x; j++) {
+            inverse.mat[i][j] = augmented.mat[i][j + matx.x];
+        }
+    }
+
+    // 释放增广矩阵内存
+
+    return inverse;
+}
+
+
+float mat_sumsqr(mat mat_in) {
+    float sum = 0.0f;
+    for (int i = 0; i < mat_in.y; i++) {
+        for (int j = 0; j < mat_in.x; j++) {
+            sum += mat_in.mat[i][j] * mat_in.mat[i][j];
+        }
+    }
+    return sum;
+}
