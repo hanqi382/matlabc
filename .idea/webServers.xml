@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="38bf06d2-2e14-4348-a420-9c86c7cb050b" name="HANNAS" url="https://github.com/jfieroajfkl/matlabc.git">
+        <fileTransfer mountedRoot="F:\project\computer\c\matlabc" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
