@@ -84,7 +84,13 @@
 		<Unit filename="F:/project/computer/c/matlabc malloc/matlabc/Inc/Matrix.h">
 			<Option target="matlabc"/>
 		</Unit>
+		<Unit filename="F:/project/computer/c/matlabc malloc/matlabc/Inc/Matrix_Transform.h">
+			<Option target="matlabc"/>
+		</Unit>
 		<Unit filename="F:/project/computer/c/matlabc malloc/matlabc/Src/Matrix.c">
+			<Option target="matlabc"/>
+		</Unit>
+		<Unit filename="F:/project/computer/c/matlabc malloc/matlabc/Src/Matrix_Transform.c">
 			<Option target="matlabc"/>
 		</Unit>
 		<Unit filename="F:/project/computer/c/matlabc malloc/CMakeLists.txt">

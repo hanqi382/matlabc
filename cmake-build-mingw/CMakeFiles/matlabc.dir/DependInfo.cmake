@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "F:/project/computer/c/matlabc malloc/main.c" "CMakeFiles/matlabc.dir/main.c.obj" "gcc" "CMakeFiles/matlabc.dir/main.c.obj.d"
   "F:/project/computer/c/matlabc malloc/matlabc/Src/Matrix.c" "CMakeFiles/matlabc.dir/matlabc/Src/Matrix.c.obj" "gcc" "CMakeFiles/matlabc.dir/matlabc/Src/Matrix.c.obj.d"
+  "F:/project/computer/c/matlabc malloc/matlabc/Src/Matrix_Transform.c" "CMakeFiles/matlabc.dir/matlabc/Src/Matrix_Transform.c.obj" "gcc" "CMakeFiles/matlabc.dir/matlabc/Src/Matrix_Transform.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

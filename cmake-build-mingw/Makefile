@@ -176,6 +176,30 @@ matlabc/Src/Matrix.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\matlabc.dir\build.make CMakeFiles/matlabc.dir/matlabc/Src/Matrix.c.s
 .PHONY : matlabc/Src/Matrix.c.s
 
+matlabc/Src/Matrix_Transform.obj: matlabc/Src/Matrix_Transform.c.obj
+.PHONY : matlabc/Src/Matrix_Transform.obj
+
+# target to build an object file
+matlabc/Src/Matrix_Transform.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\matlabc.dir\build.make CMakeFiles/matlabc.dir/matlabc/Src/Matrix_Transform.c.obj
+.PHONY : matlabc/Src/Matrix_Transform.c.obj
+
+matlabc/Src/Matrix_Transform.i: matlabc/Src/Matrix_Transform.c.i
+.PHONY : matlabc/Src/Matrix_Transform.i
+
+# target to preprocess a source file
+matlabc/Src/Matrix_Transform.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\matlabc.dir\build.make CMakeFiles/matlabc.dir/matlabc/Src/Matrix_Transform.c.i
+.PHONY : matlabc/Src/Matrix_Transform.c.i
+
+matlabc/Src/Matrix_Transform.s: matlabc/Src/Matrix_Transform.c.s
+.PHONY : matlabc/Src/Matrix_Transform.s
+
+# target to generate assembly for a file
+matlabc/Src/Matrix_Transform.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\matlabc.dir\build.make CMakeFiles/matlabc.dir/matlabc/Src/Matrix_Transform.c.s
+.PHONY : matlabc/Src/Matrix_Transform.c.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -191,6 +215,9 @@ help:
 	@echo ... matlabc/Src/Matrix.obj
 	@echo ... matlabc/Src/Matrix.i
 	@echo ... matlabc/Src/Matrix.s
+	@echo ... matlabc/Src/Matrix_Transform.obj
+	@echo ... matlabc/Src/Matrix_Transform.i
+	@echo ... matlabc/Src/Matrix_Transform.s
 .PHONY : help
 
 

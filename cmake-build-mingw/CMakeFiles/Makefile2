@@ -80,12 +80,12 @@ clean: CMakeFiles/matlabc.dir/clean
 CMakeFiles/matlabc.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\matlabc.dir\build.make CMakeFiles/matlabc.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\matlabc.dir\build.make CMakeFiles/matlabc.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="F:\project\computer\c\matlabc malloc\cmake-build-mingw\CMakeFiles" --progress-num=1,2,3 "Built target matlabc"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="F:\project\computer\c\matlabc malloc\cmake-build-mingw\CMakeFiles" --progress-num=1,2,3,4 "Built target matlabc"
 .PHONY : CMakeFiles/matlabc.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/matlabc.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "F:\project\computer\c\matlabc malloc\cmake-build-mingw\CMakeFiles" 3
+	$(CMAKE_COMMAND) -E cmake_progress_start "F:\project\computer\c\matlabc malloc\cmake-build-mingw\CMakeFiles" 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/matlabc.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "F:\project\computer\c\matlabc malloc\cmake-build-mingw\CMakeFiles" 0
 .PHONY : CMakeFiles/matlabc.dir/rule

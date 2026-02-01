@@ -54,6 +54,7 @@ list array_list(float listx[]);
 mat mat_input(float **num, int x, int y);//二维载入
 mat mat_inverse(mat matx);
 float mat_sumsqr(mat mat_in);
+
 #ifdef __cplusplus
 }
 #endif

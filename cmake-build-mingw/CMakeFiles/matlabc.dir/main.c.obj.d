@@ -21,4 +21,6 @@ CMakeFiles/matlabc.dir/main.c.obj: \
  F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
  F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/malloc.h \
  F:/IDE/Jetbrains/CLion/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/mm_malloc.h \
- F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/errno.h
+ F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/errno.h \
+ F:/project/computer/c/matlabc\ malloc/matlabc/Inc/Matrix_Transform.h \
+ F:/project/computer/c/matlabc\ malloc/matlabc/Inc/Matrix.h
