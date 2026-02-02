@@ -60,6 +60,7 @@ int main(void) {
     mat a =dingyi();
     mat b =dingyi2();
     printf("a\n");
+    //mat_init(&a,3,2)
     mat_print(a);
     printf("\n");
     printf("b\n");

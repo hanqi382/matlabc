@@ -16,6 +16,7 @@ CMakeFiles/matlabc.dir/main.c.obj: F:/project/computer/c/matlabc\ malloc/main.c 
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/errno.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/limits.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/malloc.h \
+  F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/math.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
@@ -65,6 +66,7 @@ CMakeFiles/matlabc.dir/matlabc/Src/Matrix_Transform.c.obj: F:/project/computer/c
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/errno.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/limits.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/malloc.h \
+  F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/math.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
   F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
@@ -109,6 +111,8 @@ F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/stdlib.h:
 F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/limits.h:
 
 F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/malloc.h:
+
+F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/math.h:
 
 F:/IDE/Jetbrains/CLion/bin/mingw/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h:
 
