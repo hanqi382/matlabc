@@ -10,7 +10,7 @@ mat Rx(float theta)
             {0, cos(theta),-sin(theta)},
             {0,sin(theta),cos(theta)}
     };
-    float *Rx_ptrs={Rx[0],Rx[1],Rx[2]};
+    float *Rx_ptrs[3]={Rx[0],Rx[1],Rx[2]};
     //mat_init(&Rx,3,3);
 
     return mat_input(Rx_ptrs,3,3);
@@ -23,7 +23,7 @@ mat Ry(float theta)
             {0, 1,0},
             {-sin(theta),0,cos(theta)}
     };
-    float *Ry_ptrs={Ry[0],Ry[1],Ry[2]};
+    float *Ry_ptrs[3]={Ry[0],Ry[1],Ry[2]};
     //mat_init(&Rx,3,3);
 
     return mat_input(Ry_ptrs,3,3);
@@ -36,7 +36,7 @@ mat Rz(float theta)
             {sin(theta), cos(theta),0},
             {0,0,1}
     };
-    float *Rz_ptrs={Rz[0],Rz[1],Rz[2]};
+    float *Rz_ptrs[3]={Rz[0],Rz[1],Rz[2]};
     //mat_init(&Rx,3,3);
 
     return mat_input(Rz_ptrs,3,3);
@@ -51,7 +51,7 @@ mat Ttrans(float Tx,float Ty,float Tz)
             {0,0,0,1}
     };
     float *Ttrans_ptrs[4]={Ttrans[0],Ttrans[1],Ttrans[2],Ttrans[3]};
-    return  mat_input(&Ttrans_ptrs,4,4);
+    return  mat_input(Ttrans_ptrs,4,4);
 
 }
 
